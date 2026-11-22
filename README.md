@@ -33,7 +33,7 @@
 ---
 
 ### 📚 Research & Publications
-* **Spice Wizard: A Unified AI Agent for Netlist Generation.** *TechRxiv. February 20, 2026.*
+* **Asymmetric Residual Adapters for Domain-Incremental Audio Classification.** *DCASE. October 28, 2026.*
 
 
 ---
